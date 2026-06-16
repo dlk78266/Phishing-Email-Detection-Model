@@ -1,0 +1,60 @@
+text,label
+"Dear customer, your account has been suspended. Click here to verify your identity immediately: http://secure-bank-verify.com/login",phishing
+"URGENT: Your PayPal account will be locked in 24 hours. Confirm your password now at http://paypal-security-update.com",phishing
+"Congratulations! You have won a $1000 Amazon gift card. Click the link to claim your prize now: http://free-giftcard-claim.net",phishing
+"Your bank account has unusual activity. Verify your identity at http://bank-secure-login.com to avoid suspension.",phishing
+"Dear user, your email storage is full. Click here to upgrade your account: http://mail-storage-upgrade.com",phishing
+"Action required: Your Netflix payment failed. Update your billing information here: http://netflix-billing-update.com",phishing
+"You have a pending refund of $250. Click here to claim: http://refund-claim-now.com",phishing
+"Security Alert: Someone tried to login to your account. Verify now at http://account-verify-secure.com",phishing
+"Your Apple ID has been locked due to suspicious activity. Confirm your identity: http://apple-id-confirm.com",phishing
+"FINAL NOTICE: Your subscription will be cancelled. Click to renew immediately: http://renew-subscription-now.com",phishing
+"Dear winner, you have been selected for a cash prize of $5000. Provide your bank details to claim: http://claim-prize-now.com",phishing
+"Your password will expire today. Click here to reset it immediately: http://reset-password-now.com",phishing
+"We detected unusual sign-in activity on your Microsoft account. Verify now: http://microsoft-account-verify.com",phishing
+"Your package could not be delivered. Pay a small fee to reschedule delivery: http://delivery-fee-pay.com",phishing
+"Important: Your tax refund is ready. Click here to claim your refund: http://tax-refund-claim.com",phishing
+"Dear customer, update your payment details to avoid service interruption: http://update-payment-info.com",phishing
+"Your account has been compromised. Change your password immediately by clicking here: http://secure-password-change.com",phishing
+"Click here to confirm your email and unlock your account: http://confirm-email-unlock.com",phishing
+"Your invoice is overdue. Click here to make payment immediately to avoid penalty: http://invoice-payment-due.com",phishing
+"Win a brand new iPhone! Just click here and enter your details to participate: http://win-iphone-now.com",phishing
+"Dear employee, your HR portal password has expired. Reset it here: http://hr-portal-reset.com",phishing
+"Your social media account has been reported. Verify your identity to avoid permanent ban: http://social-verify-account.com",phishing
+"Alert: Unusual login detected from a new device. Secure your account now: http://secure-account-alert.com",phishing
+"You have an unpaid invoice attached. Open the attachment and enter your login details to view: http://view-invoice-login.com",phishing
+"Your cloud storage is almost full. Click here to upgrade for free: http://free-storage-upgrade.com",phishing
+"Dear user, confirm your subscription to avoid account suspension: http://confirm-subscription-now.com",phishing
+"Your credit card has been charged $499. If this was not you, click here to dispute: http://dispute-charge-now.com",phishing
+"Last chance! Your domain registration is expiring. Renew now to avoid losing it: http://domain-renew-now.com",phishing
+"We could not verify your billing information. Update it now to continue service: http://billing-update-required.com",phishing
+"Your account access will be restricted. Confirm your details within 24 hours: http://confirm-details-now.com",phishing
+"Hi team, please find attached the meeting notes from yesterday's call. Let me know if I missed anything.",legitimate
+"Your order #45821 has been shipped and will arrive within 3-5 business days. Track your package on our website.",legitimate
+"Reminder: Your monthly subscription will renew automatically next week. No action is needed.",legitimate
+"Thanks for joining the call today. I've attached the slides we discussed for your reference.",legitimate
+"Hi, just checking in to see if you had a chance to review the document I sent last week.",legitimate
+"Your flight booking confirmation: Flight AI202 from Hyderabad to Bangalore on 20th June, departing at 10:30 AM.",legitimate
+"Hello, the project deadline has been moved to next Friday. Please plan accordingly.",legitimate
+"Hi, here is the invoice for last month's services. Let us know if you have any questions.",legitimate
+"Welcome to our newsletter! Here are this week's top articles on technology and science.",legitimate
+"Your library book is due in 3 days. Please return or renew it online to avoid late fees.",legitimate
+"Hi, can we reschedule our meeting from 3 PM to 4 PM tomorrow? Let me know if that works.",legitimate
+"Thank you for your purchase. Your receipt is attached for your records.",legitimate
+"The quarterly report has been finalized and shared in the team drive. Please review before Monday.",legitimate
+"Hi, attached is the resume you requested for the open position. Let me know your thoughts.",legitimate
+"Your appointment with Dr. Sharma is confirmed for June 18th at 11:00 AM.",legitimate
+"Hello, just a quick note to say thanks for your help with the presentation yesterday.",legitimate
+"Your electricity bill for this month is now available. View it in your account dashboard.",legitimate
+"Hi team, the server maintenance is scheduled for tonight from 11 PM to 1 AM. Expect brief downtime.",legitimate
+"Hi, attached are the photos from the team event last weekend. Great time everyone!",legitimate
+"Your gym membership renews on the 1st of next month. Visit the front desk for any changes.",legitimate
+"Hello, I wanted to follow up on our conversation about the new onboarding process.",legitimate
+"Your weekly summary: 12 new emails, 3 meetings scheduled, and 1 task due tomorrow.",legitimate
+"Hi, the document you shared has been reviewed and approved. Great work!",legitimate
+"Your subscription to the monthly magazine has been confirmed. Issue 1 arrives next week.",legitimate
+"Hello, here is the agenda for tomorrow's team sync. Please come prepared with updates.",legitimate
+"Your reservation at Cafe Mocha for 2 people on Saturday at 7 PM is confirmed.",legitimate
+"Hi, just wanted to confirm our lunch plans for tomorrow at 1 PM near the office.",legitimate
+"The new company holiday calendar has been uploaded to the shared drive for everyone to view.",legitimate
+"Hi, attached is the updated project timeline. Let me know if you have any feedback.",legitimate
